@@ -88,7 +88,7 @@ $(document).ready(function(){
                 
             }
             
-        }, 75);
+        }, 100);
 
         let pro_2 = setInterval(function(){
              $(".s_2").html(i++ + "%");
@@ -116,7 +116,7 @@ let val = js.innerHTML;
             clearInterval(pro_);
            }
 
-        }, 70);
+        }, 105);
 
         // start coding sql progress
 
@@ -131,7 +131,7 @@ let val = my.innerHTML;
             clearInterval(db_);
            }
 
-        }, 73);
+        }, 110);
 
         // start coding php progress
 
@@ -146,7 +146,7 @@ let val = my.innerHTML;
             clearInterval(back);
            }
 
-        }, 75);
+        }, 115);
 
         // start coding nodejs progress
 
@@ -161,7 +161,7 @@ let val = node.innerHTML;
             clearInterval(back_);
            }
 
-        }, 50);
+        }, 120);
         $(".key").tooltip({
             placement:"right"
         }

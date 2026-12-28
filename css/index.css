@@ -41,12 +41,11 @@ ul li a{
     -webkit-background-clip:text;
     background-clip:text;
     color:transparent;
-    --animate-duration:3s !important;
+    
 
 
 }
 .solo_p{
-    --animate-duration:2s !important;
 }
 .intro_{
     word-spacing: 1px !important;
@@ -56,7 +55,6 @@ ul li a{
 }
 .botton{
     border-radius: 18px!important;
-    --animate-duration:1s !important;
     border:none!important;
 
 
@@ -64,19 +62,30 @@ ul li a{
 }
 
 .btn_c{
-    color:white!important;
     
     border:none !important;
+    color:white!important;
+
 
 
 
 }
+.btn_p{
+    border-bottom:none!important;
+    color:white;
+
+}
+/* .btn_p:hover{
+    border-bottom:none!important;
+
+         color:black;
+
+} */
 
 .botton_pro{
     background: linear-gradient(to right,black, black)  !important;
     border-radius: 18px!important;
     color:white!important;
-    --animate-duration:2s !important;
 
 }
 .botton_pro:hover{
@@ -337,9 +346,11 @@ ul li a{
 }
 /* start coding nav hover  */
 .nav-item:hover{
-    background-color:rgba(152, 123, 238, 0.585) !important;
+    background-color:rgba(152, 123, 238, 0.499) !important;
     .nav-link{
         color:rgba(255, 255, 255, 0.926) !important;
+        /* color:rgba(208, 231, 31, 0.848)!important; */
+        font-size: 18px !important;
 
     }
     transition:0.8s !important;
